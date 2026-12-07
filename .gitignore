@@ -1,0 +1,12 @@
+    **/target/
+    /target/
+    
+    # Editor & IDE configs
+    .zed/
+    .vscode/
+    .idea/
+    
+    # OS-generated files
+    .DS_Store
+    Thumbs.db
+    EOF
