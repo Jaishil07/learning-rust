@@ -12,10 +12,12 @@ fn main() {
     let x = x + 1;
     println!("{x}");
 
+    let x = x + 3;
+
     {
         let x = x * 2;
         println!("Value of x in inner block is: {x}");
-    }
+    } 
 
     println!("Value of x in outer block is: {x}");
 
