@@ -4,3 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+<<<<<<< HEAD
+=======
+rand = "0.10.1"
+>>>>>>> 1c8fa55e0a6d7451fb97da7aa4a7a626ca48d03db0e3a84488dea98d179ec46e
