@@ -1,8 +1,8 @@
 fn main() {
     let mut s1:String = String::from("Hello");
 
-    let r1 = &mut s1;
-    let r2 = &mut s1;
+    let _r1 = &mut s1;
+    let _r2 = &mut s1;
 
     // change_str(&mut s1);
     
