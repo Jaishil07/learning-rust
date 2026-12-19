@@ -19,11 +19,11 @@ fn main() {
 
     println!("Null: {n}");
 
-    let some_number = Some(5);
-    let some_char = Some('J');
-    let some_str = Some("Jaishil");
+    let _some_number = Some(5);
+    let _some_char = Some('J');
+    let _some_str = Some("Jaishil");
 
-    let some_none: Option<i32> = None;
+    let _some_none: Option<i32> = None;
 
     // let home = IpAddr {
     //     kind: IpAddrKind::V4,
