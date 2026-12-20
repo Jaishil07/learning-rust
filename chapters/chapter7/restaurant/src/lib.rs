@@ -1,6 +1,6 @@
 mod front_of_house {
     pub mod hosting {
-        pub fn add_to_waitlist() {}
+        pub fn _add_to_waitlist() {}
 
         fn _seat_at_table() {}
     }
@@ -17,14 +17,14 @@ mod front_of_house {
 mod back_of_house {
     pub struct Breakfast {
         pub toast: String,
-        fruit: String,
+        _fruit: String,
     }
 
     impl Breakfast {
         pub fn summer(toast: &str) -> Breakfast {
             Breakfast {
                 toast: String::from(toast),
-                fruit: String::from("Peaches"),
+                _fruit: String::from("Peaches"),
             }
         }
     }
@@ -40,8 +40,8 @@ pub fn eat_at_restaurant() {
     meal.toast = String::from("Wheat");
     println!("I would like to toast {}, please", meal.toast);
 
-    let order1 = back_of_house::Appetizer::Salad;
-    let order2 = back_of_house::Appetizer::Soup;
+    let _order1 = back_of_house::Appetizer::Salad;
+    let _order2 = back_of_house::Appetizer::Soup;
 
     // println!("I would like, {}", meal.fruit);
 }
