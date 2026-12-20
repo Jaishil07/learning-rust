@@ -1,6 +1,10 @@
+pub use crate::front_of_house::hosting;
+// use std::{cmp::Ordering, io};
+// use std::io::{self, Write};
+
 mod front_of_house {
     pub mod hosting {
-        pub fn _add_to_waitlist() {}
+        pub fn add_to_waitlist() {}
 
         fn _seat_at_table() {}
     }
@@ -13,6 +17,7 @@ mod front_of_house {
         fn _take_payment() {}
     }
 }
+
 
 mod back_of_house {
     pub struct Breakfast {
@@ -43,5 +48,6 @@ pub fn eat_at_restaurant() {
     let _order1 = back_of_house::Appetizer::Salad;
     let _order2 = back_of_house::Appetizer::Soup;
 
+    hosting::add_to_waitlist();
     // println!("I would like, {}", meal.fruit);
 }
