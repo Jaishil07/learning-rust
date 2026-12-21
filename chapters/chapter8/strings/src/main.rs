@@ -1,5 +1,3 @@
-use std::ptr::replace;
-
 fn main() {
     let s = "Initial String";
     let _s = s.to_string();
